@@ -70,7 +70,7 @@ Ideas, bug reports and pull requests are welcome in English or Korean, especiall
 
 ## License
 
-- Code: [MIT](LICENSE)
+- Code: [MIT](LICENSE) · data and content terms: [DATA_LICENSE.md](DATA_LICENSE.md)
 - Data: Seoul Open Data Plaza, Korea Open Government License Type 1 (attribution required)
 
 Made by hwarang

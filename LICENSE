@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers the code (pipeline/, tests/, the .bat helpers and the
-workflow files).
-
-The collected and derived data (data/, export/, config/station_master.json)
-comes from Seoul Open Data Plaza and remains under its terms (Korea Open
-Government License Type 1, attribution required: "Source: Seoul Open Data
-Plaza").
